@@ -1,0 +1,26 @@
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários e de cache
+*.log
+*.tmp
+*.cache
+
+# Configurações do VS Code
+.vscode/
+
+# Dependências e pacotes
+/vendor/
+node_modules/
+
+# Arquivos de ambiente
+.env
+
+# Arquivos de backup
+*.bak
+*.old
+*.orig
+
+# Arquivos gerados por servidor local
+*.swp
